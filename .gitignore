@@ -1,0 +1,7 @@
+.env
+.venv/
+backup/*
+!backup/.gitkeep
+__pycache__/
+*.pyc
+database/seed_data/retailops_transaction_data.sql

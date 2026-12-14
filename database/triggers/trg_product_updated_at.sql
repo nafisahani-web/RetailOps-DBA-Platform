@@ -1,0 +1,11 @@
+
+DELIMITER //
+
+CREATE TRIGGER trg_product_updated_at
+BEFORE UPDATE ON products
+FOR EACH ROW
+BEGIN
+    SET NEW.updated_at = CURRENT_TIMESTAMP;
+END //
+
+DELIMITER ;
